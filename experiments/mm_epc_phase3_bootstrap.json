@@ -11,7 +11,7 @@
       "gamma_TV": 0.8383,
       "gamma_VT": 0.845,
       "asymmetry": 0.0067,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     },
     {
       "repetition": 2,
@@ -19,7 +19,7 @@
       "gamma_TV": 0.8402,
       "gamma_VT": 0.8652,
       "asymmetry": 0.025,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     },
     {
       "repetition": 3,
@@ -27,7 +27,7 @@
       "gamma_TV": 0.8295,
       "gamma_VT": 0.8439,
       "asymmetry": 0.0144,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     },
     {
       "repetition": 4,
@@ -35,7 +35,7 @@
       "gamma_TV": 0.8514,
       "gamma_VT": 0.856,
       "asymmetry": 0.0046,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     },
     {
       "repetition": 5,
@@ -43,7 +43,7 @@
       "gamma_TV": 0.8266,
       "gamma_VT": 0.8533,
       "asymmetry": 0.0267,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     },
     {
       "repetition": 6,
@@ -51,7 +51,7 @@
       "gamma_TV": 0.8267,
       "gamma_VT": 0.8411,
       "asymmetry": 0.0144,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     },
     {
       "repetition": 7,
@@ -59,7 +59,7 @@
       "gamma_TV": 0.8352,
       "gamma_VT": 0.8235,
       "asymmetry": -0.0117,
-      "direction": "T¡úV"
+      "direction": "Tâ†’V"
     },
     {
       "repetition": 8,
@@ -67,7 +67,7 @@
       "gamma_TV": 0.8114,
       "gamma_VT": 0.8399,
       "asymmetry": 0.0285,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     },
     {
       "repetition": 9,
@@ -75,7 +75,7 @@
       "gamma_TV": 0.82,
       "gamma_VT": 0.8505,
       "asymmetry": 0.0305,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     },
     {
       "repetition": 10,
@@ -83,7 +83,7 @@
       "gamma_TV": 0.8213,
       "gamma_VT": 0.8296,
       "asymmetry": 0.0083,
-      "direction": "V¡úT"
+      "direction": "Vâ†’T"
     }
   ],
   "statistical_analysis": {
