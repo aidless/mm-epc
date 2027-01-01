@@ -22,4 +22,5 @@ pytest>=7.4.0
 black>=23.0.0
 flake8>=6.0.0; python_version < "3.11"
 flake8>=7.5.0; python_version >= "3.11"
-mypy>=1.5.0
+mypy>=1.5.0; python_version < "3.10"
+mypy>=2.4.1; python_version >= "3.10"
