@@ -13,7 +13,8 @@ notebook>=6.5.0
 tqdm>=4.65.0
 
 # Optional for advanced analysis
-statsmodels>=0.14.0
+statsmodels>=0.14.0; python_version < "3.10"
+statsmodels>=0.15.0; python_version >= "3.10"
 plotly>=5.15.0
 networkx>=3.0
 
